@@ -167,7 +167,7 @@ namespace MODBUS
                                     }
                                 }
                             }
-                            else
+                            else //yei
                             {
                                 processRTUfram(buffer, bytesRead);
                             }
